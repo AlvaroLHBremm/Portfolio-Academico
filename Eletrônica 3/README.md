@@ -1,107 +1,84 @@
 # Eletrônica III
 
-Disciplina voltada ao estudo de osciladores harmônicos e multivibradores, envolvendo modelagem matemática, dimensionamento de circuitos eletrônicos, simulação computacional e implementação experimental.
+Disciplina voltada ao estudo de osciladores harmônicos e
+multivibradores, envolvendo análise matemática, dimensionamento,
+simulação computacional e experimentação de circuitos eletrônicos.
 
-Atividades desenvolvidas
+## Atividades desenvolvidas
 
-## 01 — Oscilador harmônico RC por defasagem
+### 01 — Oscilador harmônico RC por defasagem
 
-Projeto, simulação e implementação de um oscilador harmônico utilizando uma rede de defasagem RC e o amplificador operacional LM324, dimensionado para operar na frequência de 900 Hz.
+Dimensionamento, simulação e implementação em bancada de um
+oscilador harmônico por defasagem RC, utilizando o amplificador
+operacional LM324, para uma frequência de projeto de 900 Hz.
 
-Aspectos abordados:
+**Aspectos abordados:**
 
-Critério de Barkhausen;
+- Aplicação do critério de Barkhausen;
+- Dimensionamento de redes RC;
+- Análise de impedâncias complexas;
+- Compensação do efeito de carregamento entre estágios;
+- Parametrização dos cálculos no SMath Studio;
+- Ajuste do ganho da malha de realimentação;
+- Análise das condições de oscilação em simulação e bancada.
 
-Dimensionamento de redes de defasagem RC;
+**Resultados:**
 
-Análise de impedâncias complexas;
+| Condição | Frequência | Desvio relativo |
+|---|---:|---:|
+| Projeto | 900 Hz | — |
+| Simulação | 840,33 Hz | 6,63% |
+| Montagem experimental ajustada | 899,3 Hz | 0,078% |
 
-Compensação do efeito de carregamento entre estágios;
+[Relatório técnico](01-oscilador-harmonico-rc/relatorio.pdf)
 
-Ajuste do ganho da malha de realimentação;
+### 03 — Multivibrador de onda triangular
 
-Investigação experimental das condições de oscilação.
+Análise matemática e implementação experimental de um
+multivibrador constituído por estágios comparador e integrador,
+partindo de uma configuração de circuito predefinida.
 
-Resultados:
+A determinação da frequência de oscilação foi realizada utilizando
+os valores reais dos componentes, obtidos através de um medidor RLC,
+em substituição aos seus valores nominais.
 
-Condição
+**Aspectos abordados:**
 
-Frequência
+- Determinação dos limiares de comutação do comparador;
+- Caracterização dos componentes eletrônicos;
+- Análise das correntes de carga e descarga do capacitor;
+- Determinação dos tempos de subida e descida;
+- Cálculo do período e da frequência de oscilação;
+- Comparação entre resultados calculados e experimentais.
 
-Projeto
+**Resultados:**
 
-900 Hz
+| Parâmetro | Calculado | Experimental |
+|---|---:|---:|
+| Frequência | 208,5746 Hz | 208,5 Hz |
+| Tensão máxima | 3,0355 V | 3,05 V |
+| Tensão mínima | 1,7503 V | 1,74 V |
 
-Simulação inicial
+A frequência calculada apresentou um desvio relativo de aproximadamente
+0,036% em relação à medição experimental apresentada.
 
-840,33 Hz
+[Memória de cálculo e resultados experimentais](03-multivibrador-onda-triangular/relatorio.pdf)
 
-Implementação experimental ajustada
+## Ferramentas e instrumentação
 
-899,3 Hz
+### Software
 
-Relatório técnico
+- SMath Studio — Modelagem matemática e dimensionamento;
+- Proteus — Simulação de circuitos eletrônicos.
 
-## 03 — Multivibrador de onda triangular
+### Instrumentação
 
-Modelagem matemática e implementação experimental de um multivibrador constituído por estágios comparador e integrador.
+- Osciloscópio digital;
+- Medidor RLC;
+- Fonte de alimentação de bancada.
 
-Aspectos abordados:
+## Documentação
 
-Determinação dos limiares de comutação;
-
-Caracterização dos componentes por meio de medição;
-
-Análise das correntes de carga e descarga do capacitor;
-
-Determinação do período e da frequência de oscilação;
-
-Comparação entre resultados calculados e experimentais.
-
-Resultados:
-
-Parâmetro
-
-Calculado
-
-Experimental
-
-Frequência
-
-208,5746 Hz
-
-208,5 Hz
-
-Tensão máxima
-
-3,0355 V
-
-3,05 V
-
-Tensão mínima
-
-1,7503 V
-
-1,74 V
-
-O cálculo da frequência utilizando os parâmetros medidos apresentou um desvio relativo de aproximadamente 0,036% em relação à medição experimental apresentada.
-
-Memória de cálculo e resultados experimentais
-
-Ferramentas e instrumentação
-
-SMath Studio;
-
-Proteus;
-
-Osciloscópio digital;
-
-Medidor RLC;
-
-Fonte de alimentação de bancada;
-
-Protoboard.
-
-Sobre a documentação
-
-Os documentos anexados correspondem aos registros acadêmicos originais, preservando os procedimentos, resultados e limitações observados durante a realização das atividades.
+Os documentos disponibilizados correspondem aos registros acadêmicos
+originais das atividades, preservando os procedimentos, cálculos e
+resultados obtidos durante a disciplina.
