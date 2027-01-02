@@ -30,7 +30,7 @@ operacional LM324, para uma frequência de projeto de 900 Hz.
 | Simulação | 840,33 Hz | 6,63% |
 | Montagem experimental ajustada | 899,3 Hz | 0,078% |
 
-[Relatório técnico](01-oscilador-harmonico-rc/relatorio.pdf)
+[Relatório técnico]([01-oscilador-harmonico-rc/relatorio.pdf](https://github.com/AlvaroLHBremm/Portfolio-Academico/blob/main/Eletr%C3%B4nica%203/01-oscilador-harmonico-rc/Oscilador%20Harmonico%20RC%20por%20defasagem.pdf))
 
 ### 03 — Multivibrador de onda triangular
 
